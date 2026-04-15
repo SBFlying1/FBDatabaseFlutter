@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "30178968076",
+    "project_id": "footballdatabaseflutter",
+    "storage_bucket": "footballdatabaseflutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30178968076:android:655bfa3dfed010c010e429",
+        "android_client_info": {
+          "package_name": "com.example.football_database_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWsBhOjSzeK1_LiLx-8pyINsvBsAtF8VY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
